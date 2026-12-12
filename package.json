@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "pg": "^8.13.0"
+  },
+  "description": "Panic Full Pro \u2014 leitor de Panic Full de iPhone por assinatura (Asaas)",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "panic-full-pro",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
